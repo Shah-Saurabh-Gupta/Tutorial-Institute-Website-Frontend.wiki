@@ -28,4 +28,7 @@ _**Modules Used are as follow:**_
 It is also using **2 dev dependencies** namely **Nodemon** to auto run the server whenever something new get saved and **Concurrently** which is used to run 2 scripts simultaneously.
 
 
+***
+
+
 ### Welcome to the Tutorial-Institute-Website-Frontend wiki!
