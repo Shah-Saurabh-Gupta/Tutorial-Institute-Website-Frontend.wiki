@@ -4,6 +4,8 @@ _The Wiki of Frontend is below it_
 
 _**Project Status:**_ Complete
 
+_**Hosted On:**_ Heroku
+
 _**Project URL:**_
 
 _It is the wiki about the backend of the Tutorial Institute Website. The backend of the same is a private repository due to presence of some sensitive info in it. So I am writing the information about it in this one. The backend is made using following:_
@@ -34,6 +36,8 @@ It is also using **2 dev dependencies** namely **Nodemon** to auto run the serve
 ### Welcome to the Tutorial-Institute-Website-Frontend wiki!
 
 _**Project Status:**_ Complete
+
+_**Hosted On:**_ Netlify
 
 _**Project URL:**_
 
