@@ -32,3 +32,30 @@ It is also using **2 dev dependencies** namely **Nodemon** to auto run the serve
 
 
 ### Welcome to the Tutorial-Institute-Website-Frontend wiki!
+
+_**Project Status:**_ Complete
+
+_**Project URL:**_
+
+_It is the wiki about the frontend part of Tutorial Institute Website. It is made using following:_
+* The frontend is made using reactjs.
+* It is using local storage to store token coming from backend and using **context api** along with hooks to maintain the state for login logout sequence.
+* The CSS part is done using **tailwind CSS**.
+* It is using **Emailjs** to send emails to the admin's email address directly from the frontend in contact us page.
+* It contains various pages like **Home, Gallery, Contact Us, Notices, Notes, Testimonials Page, Login, Student Panel and Admin Panel** Pages.
+* In **Notices page** the user can see all the notices uploaded by the admin in chronological order starting from latest.
+* In **Notes page** the user could see and download all the free resources like jpeg, png, docs, pdf files uploaded by the admin.
+* In the **Admin Panel**, admin could register, edit, view credentials, delete any student. He can also upload, delete any new file or notice. 
+* In the **Student Panel**, each student can view and download the resources uploaded by the admin which are specific to his batch only. These resources are not publicly visible.
+* In **Contact Us page** any person could directly send any query or message to the admin's email.
+* Protected routes are also used for preventing unregistered user's access to specific routes of admin and students.
+
+_**Modules Used are as follow:**_
+*  **Reactjs**
+*  **Tailwind:** For css
+*  **Emailjs:** To send email directly from frontend
+*  **Axios:** For handling API requests from frontend and backend.
+*  **React-Router-Dom:** For Routing
+
+
+
