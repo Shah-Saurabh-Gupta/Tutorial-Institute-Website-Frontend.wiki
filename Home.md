@@ -6,7 +6,7 @@ _**Project Status:**_ Complete
 
 _**Hosted On:**_ Heroku
 
-_**Project URL:**_
+_**Project URL:**_ https://tutorial-website-backend.herokuapp.com/
 
 _It is the wiki about the backend of the Tutorial Institute Website. The backend of the same is a private repository due to presence of some sensitive info in it. So I am writing the information about it in this one. The backend is made using following:_
 *  MongoDb atlas for storing the database in cloud.
