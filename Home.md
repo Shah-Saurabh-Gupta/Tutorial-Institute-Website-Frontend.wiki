@@ -39,7 +39,7 @@ _**Project Status:**_ Complete
 
 _**Hosted On:**_ Netlify
 
-_**Project URL:**_
+_**Project URL:**_ https://angry-archimedes-4e3286.netlify.app/
 
 _It is the wiki about the frontend part of Tutorial Institute Website. It is made using following:_
 * The frontend is made using reactjs.
