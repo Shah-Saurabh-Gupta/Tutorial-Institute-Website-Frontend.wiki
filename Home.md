@@ -1,3 +1,6 @@
+### Inspiration Story:
+_The idea to develop this project came to me during the testing times we saw during COVID-19 virus, when businesses were getting closed due to government restrictions. Many small tuition institutes were forced to close because they couldn't keep open and also did not have much online presence to keep the students engaged. This project was my way to fulfill this shortcoming by using all the methods to keep the website and resources it uses as cheap as possible._
+
 ### Welcome to the Tutorial-Institute-Website-Backend Wiki!
 
 _The Wiki of Frontend is below it_
